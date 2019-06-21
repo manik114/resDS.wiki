@@ -96,7 +96,6 @@ Text,Polarity
 এটা খুব সুস্বাদু,excellent
 গ্রেট খাবার,excellent
 ভাল খাবার,good
-
 ভাল স্বাদ,good
 ফাউল সব খাবার,bad
 এটা তো খাইতেই হবে,excellent
