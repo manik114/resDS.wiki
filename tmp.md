@@ -797,7 +797,7 @@ Text,Polarity
 খুব দুর্বল পরিষেবা এবং খাবারের পরিমাণ অনেক কম,bad
 আমি জায়গাটি খাবারের জন্য পছন্দ করি,good
 জঘন্য ওয়েটার সামগ্রিক অভিজ্ঞতা,bad
-শহরে সেরা কালাভুনা!,excellent
+শহরে সেরা কালাভুনা !,excellent
 রান্না বেশ প্রামাণিক এবং পরিষেবাটি বেশ ভালো,good
 ওয়েটাররা ভাল প্রশিক্ষিত নয়,bad
 তারা গ্রাহককে খুব অস্বস্তিকর করে তুলেছিল,bad
@@ -818,3 +818,25 @@ biriyaniTa onek valo,excellent
 asa kori onek valo lagbe,good
 eto dam beshi keno rakhsen,bad
 tara kastomarer dike kheyal e kore na,bad
+ajkei ekhane zabo,good
+tader sarvis onek valo,excellent
+purai baje khabar,bad
+na ar asa zabe na,bad
+Taka gulu nosto holo,bad
+tader bebohar to ekdom kharap,bad
+lebu pani onek valo legeche,good
+tara tO valo pani O khete dite pare na,bad
+tader tO jayga onek kom,bad
+ভালো খাওয়াতে পারলে খাওয়ান না হলে চলে যান,bad
+হুদাই একটা রেস্টুরেন্ট দিয়ে বসছেন,bad
+আপনারা কি আসলেই জানেন খাবার কিভাবে বানাতে হয় ?,bad
+চকলেট অনেক বাজে লাগলো,bad
+বিরিয়ানিটা একদমই খারাপ লেগেছে,bad
+bah onek valo,excellent
+onek agei khawa bad dichi,bad
+khabar valo chilo kintu dam to onek beshi,bad
+poriman barano dorkar,bad
+beshi valo legeche,excellent
+onek jos chilo,excellent
+ze ekbar khabe se bar bar asbei,excellent
+jaygaTi O onek valo legeche,excellent
