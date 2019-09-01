@@ -192,6 +192,17 @@ Text,Polarity
 আমি এখানকার কালাভুনার বিশাল ফ্যান,excellent
 মুখরোচক,good
 অবশ্যই আমি আবার আসব,good
+কাবাব টা দারুন তো,excellent
+কেক টা স্মুথ না,bad
+প্রন সিযযলিং অসাধারণ,excellent
+খাবার রিসোনাবল টাইম এর মধ্যে দিয়ে দেয়,good
+সুপ টা ঝাল,bad
+ব্ল্যাক ফরেস্ট কেক তিতা কেন বুঝলাম না,bad
+তাদের বিহাভ অনেক পোলাইট,good
+প্রাইসটা রিসোনাবল মনে হয়নি আমার কাছে,bad
+কফির স্মেল ফাণ্টাসটিক,excellent
+দই টা বাজে আমি খাইসি আগে,bad
+এক্সিলেণ্ট ফুড এক্সিলেণ্ট সেবা,excellent
 কিছুটা ধীর পরিষেবাটি অন্যথায় ঠিক আছে,bad
 ব্যয়বহুল এবং অসাধারণ খাবার নয়,bad
 খুব টেস্ট,excellent
@@ -200,6 +211,8 @@ Text,Polarity
 বাংলা খাবার গুলোই বেশি ভালো লাগে,good
 প্রাইসটা একদম পার্ফেক্ট লাগসে,good
 দাম বেশি নেয়,bad
+eto dam beshi keno rakhsen,bad
+tara kastomarer dike kheyal e kore na,bad
 ক্ষুধা লাগাইয়া দিলা মিয়া,good
 দুর্দান্ত খাবারের মান এবং সামগ্রিক অভিজ্ঞতা,excellent
 দেরিতে খাবার দেয়,bad
@@ -213,6 +226,7 @@ Text,Polarity
 মূল্য অনুযায়ী প্রকৃত খাদ্য প্রদান করে,good
 এখানকার খাদ্য আমার মতে বিশ্বের সেরা,excellent
 সবচেয়ে খারাপ বুফে,bad
+ajkei ekhane zabo,good
 এটা নকলটা,bad
 তবে দাম অনেক কম যা ভালো লেগেছে,good
 কি দারুন,excellent
@@ -223,6 +237,10 @@ Text,Polarity
 সবচেয়ে সস্তা খাদ্য,good
 এমনকি তারা কীভাবে গ্রাহকদের সাথে ডিল করতে হয় তাও জানেন না,bad
 খুব বেশি স্বাদযুক্ত,good
+অনেক সুন্দর ইণ্টেরিওর ডিজাইন,good
+অর্ডার দেওয়ার পরে খাবার দিতে বেশি সময় নেয়,bad
+তারা কাস্টমার কে অনেকক্ষণ বসিয়ে রাখেনা,good
+ফ্রেন্ডসদের হাংআউট এর জন্য জায়গা টা ভাল,good
 খুব ভালো,excellent
 ভালো খাবারের জন্য অবশ্যই একটি উপযুক্ত জায়গা,good
 চাউলের মান খারাপ,bad
@@ -319,6 +337,10 @@ Text,Polarity
 খাদ্যের জন্য চমৎকার জায়গা,excellent
 ভালো খাদ্য আইটেম,good
 খাবারগুলো অনেক ভালো লেগেছে আমার,good
+tader khabar onek kharap,bad
+dam onek beshi rakhe,bad
+tader sarvis onek valo,excellent
+purai baje khabar,bad
 ভালো খাবারের জন্য দুর্দান্ত জায়গা,excellent
 খাবার খুব সুস্বাদু ছিলো,good
 এক কথায় অসাধারণ,excellent
@@ -342,6 +364,8 @@ Text,Polarity
 সমস্ত বাংলাদেশ খাদ্যপ্রেমীদেরকে এখানে যেতে বলবো তাদের ব্যবহারের জন্য,good
 অন্তত একটি ক্ষমা চাওয়া উচিৎ ছিলো,bad
 আমার প্রিয় মিষ্টির দোকান,good
+dam ekhane onek kom,good
+kom dame onek valO khabar paben,excellent
 তাদের পরিষেবা খুব খারাপ ছিলো,bad
 তাদের খাদ্য তালিকা আমার মতে বিশ্ব সেরা,excellent
 ভালো পরিবেশ,good
@@ -351,6 +375,7 @@ Text,Polarity
 সবচেয়ে খারাপ পরিষেবা এবং হতাশাজনক মনোভাব,bad
 আমি এই খাবার ভালোবাসি,good
 অসাধারণ,excellent
+asa kori onek valo lagbe,good
 কিন্তু ভিড় অনেক ছিলো,bad
 পাড়ার কাছে এমন জায়গা পেয়ে ভালো লাগছে,good
 ব্যবহার খারাপ,bad
@@ -361,12 +386,14 @@ Text,Polarity
 আচারগুলো আসলেই অনেক মজার,good
 বিরিয়ানি হেব্বি টেষ্ট,excellent
 খাবার এর স্বাদ খারাপ,bad
+as kori kharap lagbe na,good
 দাম অনেক বেশী,bad
 পরিবেশটিও বেশ ভালো,good
 স্বাদে মাঝারির চেয়ে কম তাই খাবারগুলো পছন্দ করিনি,bad
 খুব মজার আচার,good
 গরুর মাংস এবং মুরগির চ্যাপ কিছুটা পোড়া হয়েছিলো,bad
 লুচি ছিলো অস্বাভাবিক রকমের ঠান্ডা,bad
+ekbar ghure aste paren,good
 লেবু পানি ভালো ছিলো,good
 আর যাবো না,bad
 সঠিক কাবাব খাওয়ার জন্য উত্তম জায়গা,excellent
@@ -375,6 +402,7 @@ Text,Polarity
 খাবার দুর্গন্ধযুক্ত,bad
 ভালো গ্রাহক পরিষেবা সহ সুস্বাদু এবং মুখরোচক খাবার,excellent
 পরিবেশ ৯ যা অনেক ভালো,good
+biriyaniTa onek valo,excellent
 কোপাইছি আজকে,good
 এগুলো ফালতু খাবার,bad
 আশ্চর্যজনক এইসব খাদ্য,excellent
@@ -443,6 +471,7 @@ Text,Polarity
 তাদের মূল্যের নীতি খারাপ,bad
 অভ্যন্তর অনেক পছন্দ হয়েছে,good
 এর চেয়ে মোঘলাই পরটা ভালো,bad
+ar zabo na eTate,bad
 কি সুন্দর,excellent
 গরুর মাংস এবং মুরগির চ্যাপ দুটোই কিছুটা পোড়া হয়েছিলো,bad
 পরিষেবা নিয়ে বলার কিছুই নেই,bad
@@ -513,6 +542,7 @@ Text,Polarity
 এখানে হাঁসের মাংস খাইসিলাম ভালোই মজা ছিলো,excellent
 তাদের হোটেল তেমন পরিষ্কার করে না,bad
 বিখ্যাত রসমালাই,good
+valoi laglo ekhane kheye,good
 এটা কপি করা হোটেলটা,bad
 কি ফালতু সব খাবার,bad
 প্রাইস একদম পার্ফেক্ট লাগছে আমার কাছে,excellent
@@ -525,6 +555,7 @@ Text,Polarity
 অন্যরকম খাদ্য,good
 সবচেয়ে ভালো খিচুড়ি যা আমার জীবনে খেয়েছি,excellent
 তিতা খাবার,bad
+jaygaTi O onek valo legeche,excellent
 খাবার সুস্বাদু সাথে পরিষেবাও ভালো,good
 পরিমাণ কিছুটা বাড়ানো উচিত,bad
 তাদের খাদ্য দাম এত সস্তা,excellent
@@ -557,7 +588,7 @@ Text,Polarity
 লুচি কিছুটা তৈলাক্ত ছিলো,bad
 দামও যুক্তিসঙ্গত ছিলো,good
 আমাদের খাবার খাওয়ার জন্য খুব সুন্দর অভিজ্ঞতা ছিলো,excellent
-শহরের সেরা চ্যাপ বিশেষত লেবু পানি ,excellent
+শহরের সেরা চ্যাপ বিশেষত লেবু পানি,excellent
 খারাপ পরিবেশেন,bad
 এটি বন্ধুদের সাথে দেখা করার জন্য দুর্দান্ত জায়গা,excellent
 বাংলাদেশের সেরা চ্যাপ,good
@@ -712,12 +743,14 @@ Text,Polarity
 দাম খুব বেশি,bad
 পরিবেশনে আরও মনোযোগ প্রয়োজন,good
 বিনয়ী ভাব ছিলো,good
+onek agei khawa bad dichi,bad
 ওই দোকানটাই এমন স্যাসড়া সব,bad
 সিঙ্গারা খারাপ না,good
 আর কখনও যাবেন না,bad
 গরম সিঙ্গারা এমনিতে ও ভালো লাগে,good
 আর জীবনেও খেতাম না,bad
 খাবারের মানটি দুর্দান্ত,excellent
+valoi laglo ekhane kheye,good
 দোকানদার তো ম‌নে হ‌চ্ছে রি‌তিমত চামার,bad
 কিন্তু আমার কাছে ভালোই লাগে,good
 তাদের উচিত ভালো কোনো পজিশনে শুরু করা,bad
@@ -739,6 +772,8 @@ Text,Polarity
 আশ্চর্যজনক সব খাবার আছে,excellent
 খিচুড়ি ও কালাভুনা সত্যিই দুর্দান্ত,excellent
 আসলে বেশ অস্বাস্থ্যকর,bad
+khabar valo chilo kintu dam to onek beshi,bad
+onek jos chilo,excellent
 টক খাদ্য,bad
 সবার জন্য সেরা পছন্দ,excellent
 ভিতরের পরিবেশ দেখলে আর খাইতে ইচ্ছা করে নাহ,bad
@@ -762,16 +797,20 @@ Text,Polarity
 কোনও গ্রাহক পরিষেবা নেই,bad
 সামগ্রিকভাবে তাদের খাবারও ভালো,good
 দাম বেশি,bad
+poriman barano dorkar,bad
 এটি বিভিন্ন ধরণের খাবারের জন্য দুর্দান্ত জায়গা,excellent
 সব মিষ্টি ভালো,good
 গরুর মাংস পুরোপুরি রান্না করা হয়,good
 খুব ন্যায্য মূল্য,good
+
+
 সামগ্রিকভাবে এটি চ্যাপ প্রেমীদের পক্ষে অত্যন্ত প্রস্তাবিত স্থান,good
 খুব ছোট জায়গা,bad
 চ্যাপ এবং হালিম আশ্চর্যজনক ছিলো,excellent
 এখন আর যাওয়া হয়না,bad
 আমি নিরাশ হয়নি,good
 খাবারগুলো বেশ মজার,good
+beshi valo legeche,excellent
 পরিহার করেছি অনেক আগে,bad
 খাবারের স্বাদ এবং গুণমানটি অনেক ভালো ছিলো,excellent
 আসলে খুব খারাপ,bad
@@ -805,43 +844,14 @@ Text,Polarity
 অত্যন্ত প্রশংসনীয়,excellent
 সুন্দর এবং সুস্বাদু খাবার,good
 ekhane ar khabo na,bad
-valoi laglo ekhane kheye,good
-valoi laglo ekhane kheye,good
-ar zabo na eTate,bad
-tader khabar onek kharap,bad
-dam onek beshi rakhe,bad
-dam ekhane onek kom,good
-kom dame onek valO khabar paben,excellent
-ekbar ghure aste paren,good
-as kori kharap lagbe na,good
-biriyaniTa onek valo,excellent
-asa kori onek valo lagbe,good
-eto dam beshi keno rakhsen,bad
-tara kastomarer dike kheyal e kore na,bad
-ajkei ekhane zabo,good
-tader sarvis onek valo,excellent
-purai baje khabar,bad
-na ar asa zabe na,bad
-Taka gulu nosto holo,bad
-tader bebohar to ekdom kharap,bad
-lebu pani onek valo legeche,good
 tara tO valo pani O khete dite pare na,bad
-tader tO jayga onek kom,bad
 ভালো খাওয়াতে পারলে খাওয়ান না হলে চলে যান,bad
 হুদাই একটা রেস্টুরেন্ট দিয়ে বসছেন,bad
 আপনারা কি আসলেই জানেন খাবার কিভাবে বানাতে হয় ?,bad
 চকলেট অনেক বাজে লাগলো,bad
 বিরিয়ানিটা একদমই খারাপ লেগেছে,bad
 bah onek valo,excellent
-onek agei khawa bad dichi,bad
-khabar valo chilo kintu dam to onek beshi,bad
-poriman barano dorkar,bad
-beshi valo legeche,excellent
-onek jos chilo,excellent
 ze ekbar khabe se bar bar asbei,excellent
-jaygaTi O onek valo legeche,excellent
-
-
 তারা তাদের খাদ্যের মান এবং পরিষেবা উন্নত করেছে,good
 তারা খাবার পরিবেশন করতে  অনেক সময় নিয়েছে,bad
 সবচেয়ে খারাপ পরিষেবা,bad
@@ -857,6 +867,7 @@ jaygaTi O onek valo legeche,excellent
 ছোট চিংড়ি ভাজি,bad
 দাম এবং গুণমান উভয়ই সন্তোষজনক,good
 এএ সাইজের ব্যাটারির মতো স্প্রিং রোল শক্ত,bad
+na ar asa zabe na,bad
 সেট মেনু খুব সুস্বাদু এবং যুক্তিসঙ্গত দাম,good
 খাদ্য হতাশ করলো ,bad
 সবচেয়ে খারাপ খাবার,bad
@@ -869,6 +880,8 @@ jaygaTi O onek valo legeche,excellent
 মানের প্রতিযোগিতামূলক বাজারে থাকার জন্য যথেষ্ট,good
 খুব ভাল,excellent
 খাবারের স্বাদ অনেক বেশি খারাপ,bad
+tader bebohar to ekdom kharap,bad
+lebu pani onek valo legeche,good
 সজ্জিত জায়গা যুক্তিসঙ্গত মূল্য এবং সুস্বাদু খাবার,good
 তারা তাদের খাদ্যের মান এবং পরিষেবা উন্নত করেছে,good
 তাদের খাবারগুলি স্বাদ এবং সজ্জাসংক্রান্ত হিসাবে দুর্দান্ত,excellent
@@ -881,6 +894,7 @@ jaygaTi O onek valo legeche,excellent
 শহরের মধ্যে সবচেয়ে ভাল খাবার,excellent
 খাবারে তেলাপোকা পাওয়া গেছে,bad
 খুব ভাল পাস্তা এবং পিজা,good
+tader tO jayga onek kom,bad
 চমৎকার ডাইনিং,excellent
 মুরগির ডানাগুলি ভালভাবে রান্না করা হয়নি এবং এটি ভয়ঙ্কর গন্ধযুক্ত,bad
 অন্যান্য খাবারগুলিও তেমন ভাল ছিল না,bad
@@ -900,6 +914,7 @@ jaygaTi O onek valo legeche,excellent
 হাঁস এর কারি টা অসাধারণ,excellent
 ওখানকার জুস অনেক টেস্টি,good
 কিন্তু খিচুড়ি মজা না,bad
+Taka gulu nosto holo,bad
 এই রেস্টুরেন্ট এর সব আইটেমই খুব টেস্ট,excellent
 আচার অনেক টক,bad
 চাইনিজ আইটেম গুলো মজার,good
@@ -964,6 +979,58 @@ jaygaTi O onek valo legeche,excellent
 ভাতের পরিমাণ অত্যধিক কম,bad
 ডাল টা সেই স্বাদ,excellent
 বার্গার এর বান টা শক্ত অনেক,bad
+খাবারের মান ঠিক ছিল কিন্তু পরিবেশ ভাল ছিল না,bad
+কেক এন্ড বার্গার এর জন্য গুড প্লেস,good
+তাদের সার্ভিস একদম ভাল ছিলনা,bad
+এটা একটা বেস্ট পেস্ট্রি রেস্টুরেন্ট,excellent
+সবসময় এরা লেট,bad
+ডেকরেসন তেমন সুন্দর না,bad
+সব কিছুই মোটামুটি ভালোই,good
+লাভলি প্লেস,good
+ডেকরেসন তেমন সুন্দর না,bad
+সব কিছুই মোটামুটি ভালোই,good
+এদের সি ফুড গুলো জোস,excellent
+সার্ভিস ম্যান সব সময় এভেলেবল থাকেনা,bad
+তাদের পিৎজা গুলো মজা,good
+স্টুডেন্ট মিট করা আর গসিপ করার জন্য ভাল প্লেস,good
+রোমানটিক প্লেস,good
+নাস্তার জন্য ভাল জায়গা তবে দাম এবং মান কিছুটা কম,good
+খাবারে লবণ বেশী ছিল,bad
+ডেকোরেশন আসলেই ইনোভেটিভ,excellent
+ফুড টেস্ট এভারেজ,good
+বাতাস সারকুলেশন এর গুড কোন ওয়ে নাই,bad
+সেখানে যাবেন না,bad
+
+সুস্বাদু এবং গন্ধ টা জাস্ট ওয়াও,excellent
+স্মেলটা ওয়াও,excellent
+বেশ ভালোই,excellent
+দামের তুলনায় খাবারটা আসলেই ভালো,good
+আমার কেকটা খুব একটা ভালো লাগেনি,bad
+সেরা মোমো সবাই ট্রাই করে দেখতে পারেন,good
+খেয়ে দেখ সেই টেষ্ট,excellent
+মোমোর সাইজ অনেক ছোট,bad
+স্বাদ এত ভাল না,bad
+স্বাদ এত ভাল না বরং অনেক ভাল,good
+দাম হিসেবে খুব খুব খুব বিস্রি স্বাদ,bad
+আমার খাওয়া সবচেয়ে টেস্টি ব্ল্যাক ফরেস্ট কেক,excellent
+আমের আচার টা ভাল ছিল না,bad
+সব খাবারে একঘেয়েমি টেস্ট,bad
+মাত্র একশ টাকায় বিগ চিকেন পিস,good
+যতটা ভাল শুনছিলাম ততটা ভাল না,bad
+খাবারের মাঝে তিতা একটা টেস্ট পাইছি,bad
+হালুয়া টা অনেক বেশিই জোস ছিল,excellent
+রাইস টা দারুণ,excellent
+ফ্রেঞ্চ ফ্রাই টা নরম ছিল,bad
+এত বেশী মজার বারগার,excellent
+ফ্রেঞ্চ ফ্রাই টা ক্রিস্পি ছিল,good
+ডাল খুব পাতলা,bad
+বিরিয়ানি আবার খেতে মন চায়,good
+রাইস বেশী ড্রাই,bad
+চিকেন ফ্রাই অনেক ইয়ামি,good
+মাংসে এত তেল কেন,bad
+ভাতের পরিমাণ অত্যধিক কম,bad
+মুগডাল টা সেই স্বাদ,excellent
+বারগার এর বান টা শক্ত অনেক,bad
 কাবাব টা দারুন তো,excellent
 কেক টা স্মুথ না,bad
 প্রন সিযযলিং অসাধারণ,excellent
@@ -980,13 +1047,13 @@ jaygaTi O onek valo legeche,excellent
 তারা কাস্টমার কে অনেকক্ষণ বসিয়ে রাখেনা,good
 ফ্রেন্ডসদের হাংআউট এর জন্য জায়গা টা ভাল,good
 খাবারের মান ঠিক ছিল কিন্তু পরিবেশ ভাল ছিল না,bad
-কেক এন্ড বার্গার এর জন্য গুড প্লেস,good
+কেক এন্ড বারগার এর জন্য গুড প্লেস,good
 তাদের সার্ভিস একদম ভাল ছিলনা,bad
 এটা একটা বেস্ট পেস্ট্রি রেস্টুরেন্ট,excellent
 সবসময় এরা লেট,bad
+লাভ্লি প্লেস,good
 ডেকরেসন তেমন সুন্দর না,bad
 সব কিছুই মোটামুটি ভালোই,good
-
 এদের সি ফুড গুলো জোস,excellent
 সার্ভিস ম্যান সব সময় এভেলেবল থাকেনা,bad
 তাদের পিৎজা গুলো মজা,good
@@ -997,8 +1064,8 @@ jaygaTi O onek valo legeche,excellent
 ডেকোরেশন আসলেই ইনোভেটিভ,excellent
 ফুড টেস্ট এভারেজ,good
 বাতাস সারকুলেশন এর গুড কোন ওয়ে নাই,bad
-সেখানে যাবেন না, bad
-খাবার টাটকা পরিবেশন করে, good
+সেখানে যাবেন না,bad
+খাবার টাটকা পরিবেশন করে,good
 কাছাকাছি প্লেস গুলোতে এরা ফ্রি তে খাবার ডেলিভারি দেয়,good
 এই রেস্টুরেন্ট এর লাইটিং গুলো অনেক সুন্দর,excellent
 রেস্টুরেন্ট এর ভিতর থেকে অনেক বাজে গন্ধ আসছিল,bad
@@ -1039,14 +1106,13 @@ jaygaTi O onek valo legeche,excellent
 পারকিং স্পেস ভালো কিন্তু বেশি বড় না,good
 চাইনিজ এর এক্সিলেন্ট প্লেস,excellent
 এখানে ওয়েডিং রিসিপশন ও হয়,good
-পার্টির জন্য তেমন ভাল প্লেস নয়,bad
-বাচ্চাদের খেলার প্লেস আছে,excellent
-রোমানটিক ডিনার এর জন্য গ্রেট প্লেস,excellent
-লোকেশন টা অফসাইট,bad
-স্টাফদের ব্যবহার অমায়িক,excellent
+পার্টির জন্য তেমন ভাল প্লেস না,bad
+রোমান্টিক ডিনার এর জন্য গ্রেট প্লেস,excellent
+লোকেশন টা ভালো না,bad
+স্টাফদের ব্যবহার অনেক ভালো,excellent
 সার্ভিস ওকে,good
 অনেক কুইক সার্ভিস দেয়,excellent
-কার পারকিং এর বাবস্থা নেই,bad
+কার পারকিং এর ব্যবস্থা নেই,bad
 নামাজের আলাদা জায়গা আছে,good
 তাদের আলাদা টয়লেট আর ফ্রেশ রুম আছে,good
 ওয়াশরুম অনলি একটা যেটা খুব বিরক্তিকর,bad
@@ -1056,12 +1122,12 @@ jaygaTi O onek valo legeche,excellent
 পারকিং স্পেস টা ভালই বড় আছে,good
 মাঝে মাঝে তারা মে বি খাবার চুরি করে,bad
 হস্পিটালিটি নাই,bad
-আমার কাছে কখনও মনে হয়নি টেস্ট অনেক ভাল কিন্তু ওকে,good
+আমার কাছে কখনও মনে হয়নি টেস্ট অনেক ভাল,bad
 বিয়ের অনুষ্ঠান করার জন্য জায়গা টা বড় না,bad
 ছোটখাটো পার্টির জন্য ভাল,good
 মেনু একটু ডিফারেন্ট আছে,good
-এখানে ভাল বাংলা চাইনিজ পাওয়া যায় না,bad
-বাচ্চা গুলো প্লে কর্ণার অনেক এনজয় করে,excellent
+এখানে ভাল চাইনিজ পাওয়া যায় না,bad
+বাচ্চা গুলো প্লে কর্ণার অনেক এনজয় করে,good
 স্টাফরা ফ্রেন্ডলি না,bad
 তাদের টেবিল ম্যানেজমেন্ট দারুণ,excellent
 অন্য জায়গার তুলনায় দাম বেশী,bad
@@ -1071,11 +1137,11 @@ jaygaTi O onek valo legeche,excellent
 ইন্ডিয়ান কুজিন অনেক মজার,excellent
 খাবারে ভ্যাট বেশী,bad
 ফ্যামিলির সাথে টাইম পাস করার জন্য প্লেস টা ভাল,good
-তারা তাদের পার্টির গেস্টদের নিয়ে বেশী বাস্ত থাকে এটা অনেক দুঃখজনক,bad
+তারা তাদের পার্টির গেস্টদের নিয়ে বেশী ব্যস্ত থাকে এটা অনেক দুঃখজনক,bad
 এই রেস্টুরেন্ট এর লিফট স্লো,bad
 তাদের নতুন জুস আর কফি টা সেই,excellent
-ওয়েটার দের সংখ্যা অনেক কম,bad
-ইন্টেরিওর ডিজাইন মাইন্ড চমৎকার,excellent
+ওয়েটারদের সংখ্যা অনেক কম,bad
+ইন্টেরিওর ডিজাইন চমৎকার,excellent
 অনেক ক্রাউডি,bad
 রেস্টুরেন্ট টা মোটামুটি বড়,good
 খাবার অর্ডার দিয়ে অনেকক্ষণ বসে থাকতে হয়,bad
